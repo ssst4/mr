@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>༅⋆⃟🇩🇿 الـَقـيَـصَـر اَلـشَـاهـَيـن</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Cairo", sans-serif;
+      background: linear-gradient(135deg, #006233, #ffffff, #d52b1e);
+      background-size: 300% 300%;
+      animation: bgMove 10s infinite alternate;
+      color: #fff;
+      text-align: center;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+
+    @keyframes bgMove {
+      0% { background-position: 0% 50%; }
+      100% { background-position: 100% 50%; }
+    }
+
+    .card {
+      background: rgba(0,0,0,0.6);
+      padding: 20px;
+      border-radius: 20px;
+      box-shadow: 0 0 25px rgba(255,255,255,0.7);
+      width: 320px;
+      animation: glow 3s infinite alternate;
+    }
+
+    @keyframes glow {
+      0% { box-shadow: 0 0 15px rgba(255,255,255,0.4); }
+      100% { box-shadow: 0 0 30px rgba(255,255,255,0.9); }
+    }
+
+    h1 {
+      font-size: 22px;
+      margin-bottom: 10px;
+      text-shadow: 0 0 15px #fff, 0 0 20px #00ffcc;
+    }
+
+    p {
+      margin: 5px 0;
+      font-size: 16px;
+    }
+
+    .btn {
+      display: block;
+      margin: 10px auto;
+      padding: 12px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-size: 16px;
+      font-weight: bold;
+      color: #fff;
+      transition: 0.3s;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .btn::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: rgba(255,255,255,0.4);
+      transform: skewX(-20deg);
+      transition: 0.5s;
+    }
+
+    .btn:hover::before {
+      left: 100%;
+    }
+
+    .btn:hover {
+      transform: scale(1.05);
+    }
+
+    .green { background: #006233; }
+    .red { background: #d52b1e; }
+    .white { background: #ffffff; color: #000; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>༅⋆⃟🇩🇿 الـَقـيَـصَـر اَلـشَـاهـَيـن</h1>
+    <p>البلد: 🇩🇿 الجزائر</p>
+    <p>العمر: 15</p>
+    <p>المهنة: مبرمج</p>
+
+    <h2>قنواتي</h2>
+    <a class="btn green" href="https://t.me/PY_MENR" target="_blank">قناتي الأساسية</a>
+    <a class="btn red" href="https://t.me/PY_1Chat" target="_blank">كروبي</a>
+
+    <h2>تواصل</h2>
+    <a class="btn white" href="https://t.me/QX_FS" target="_blank">@QX_FS</a>
+  </div>
+</body>
+</html>
